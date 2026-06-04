@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,300;1,400&display=swap');
+
+@theme {
+  --color-primary-blue: #14357A;
+}
+
+body {
+  background-color: white;
+}
+
+@layer components {
+  .btn-primary {
+    display: inline-block;
+    background-color: var(--color-primary-blue);
+    color: white;
+    font-size: 0.875rem;
+    font-weight: 600;
+    padding: 0.5rem 1.25rem;
+    border-radius: 9999px;
+    white-space: nowrap;
+    transition: opacity 0.2s;
+  }
+
+  .btn-primary:hover {
+    opacity: 0.85;
+  }
+
+  .btn-outline {
+    display: inline-block;
+    border: 2px solid var(--color-primary-blue);
+    color: var(--color-primary-blue);
+    font-size: 0.875rem;
+    font-weight: 600;
+    padding: 0.5rem 1.25rem;
+    border-radius: 9999px;
+    white-space: nowrap;
+    transition: background-color 0.2s, color 0.2s;
+  }
+
+  .btn-outline:hover {
+    background-color: var(--color-primary-blue);
+    color: white;
+  }
+}
