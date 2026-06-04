@@ -2,7 +2,6 @@
   <section class="showcase">
     <div class="showcase-header">
       <h2 class="showcase-title">Unsere <em>Getränke</em></h2>
-      <p class="showcase-subtitle">Drei Zutaten, drei Geschichten.</p>
     </div>
 
     <div
@@ -13,7 +12,6 @@
     >
       <div class="drink-image-col">
         <div class="drink-image-frame">
-          <span class="drink-image-label">{{ drink.ingredient }}</span>
           <img :src="drink.image" :alt="drink.name" class="drink-image" />
         </div>
       </div>
@@ -47,7 +45,7 @@ const drinks = [
     name: 'Yuzu Matcha Tonic',
     price: '6,80 €',
     ingredient: 'Yuzu',
-    image: '/yuzu-matcha.jpg',
+    image: '/yuzu-matcha.png',
     layers: [
       { title: 'Obere Schicht', text: 'Zeremonieller Matcha, kalt aufgeschlagen. Kräftig grün, leicht herb obenauf.' },
       { title: 'Mittlere Schicht', text: 'Yuzu-Saft. Intensiv aromatisch, zwischen Zitrone und Grapefruit.' },
@@ -58,7 +56,7 @@ const drinks = [
     name: 'Coconut Cloud Matcha',
     price: '6,90 €',
     ingredient: 'Kokos',
-    image: '/cloud-matcha.jpg',
+    image: '/cloud-matcha.png',
     layers: [
       { title: 'Obere Schicht', text: 'Dicker weißer Schaum, spiralförmig aufgetragen, mit Matcha-Pulver bestreut. Luftig, cremig, der erste Eindruck.' },
       { title: 'Mittlere Schicht', text: 'Zeremonieller Matcha, dunkelgrün, noch in Bewegung. Kräftig, intensiv, grasig.' },
@@ -69,7 +67,7 @@ const drinks = [
     name: 'Strawberry Matcha Latte',
     price: '6,50 €',
     ingredient: 'Erdbeere',
-    image: '/strawberry-matcha.jpg',
+    image: '/strawberry-matcha.png',
     layers: [
       { title: 'Obere Schicht', text: 'Drei frische Erdbeeren auf einem Spieß. Saftig, rot, der Blickfang.' },
       { title: 'Mittlere Schicht', text: 'Zeremonieller Matcha mit Milch. Kräftig grün, cremig, intensiv.' },
@@ -116,16 +114,11 @@ const drinks = [
 }
 
 .drink-image-frame {
-  @apply relative rounded-sm overflow-hidden border border-gray-100 bg-gray-50;
-  aspect-ratio: 1 / 1;
-}
-
-.drink-image-label {
-  @apply absolute top-4 left-4 text-primary-blue text-xs tracking-widest uppercase;
+  @apply overflow-hidden;
 }
 
 .drink-image {
-  @apply absolute inset-0 w-full h-full object-cover;
+  @apply w-full block;
 }
 
 .drink-content {
