@@ -1,43 +1,43 @@
 <template>
   <div class="min-h-screen bg-white">
     <header class="bg-white py-4">
-      <nav class="flex items-center justify-between w-3/4 mx-auto">
+      <nav class="flex items-center justify-between w-3/4 2xl:w-3/5 mx-auto">
         <!-- Logo -->
-        <div class="border-2 border-primary-blue w-14 h-14 relative shrink-0">
-          <div class="absolute top-1.5 left-1.5 w-2.5 h-2.5 bg-primary-blue rounded-full flex items-center justify-center">
-            <div class="w-px h-2 bg-white"></div>
-          </div>
-          <span class="absolute bottom-1 right-1 text-primary-blue font-bold text-[8px] tracking-wide leading-none">KOSMOS</span>
-        </div>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 56" class="h-10 w-auto" aria-label="Moku">
+          <circle cx="28" cy="28" r="21" fill="#14357A" />
+          <!-- Wellenlinie -->
+          <path d="M14,28 C18,21 23,35 28,28 C33,21 38,35 42,28" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round"/>
+          <text x="64" y="28" dominant-baseline="middle" font-family="'Playfair Display', Georgia, serif" font-size="24" font-style="italic" fill="#14357A">Moku</text>
+        </svg>
 
         <!-- Nav Links + CTA (versteckt auf Mobile) -->
         <div class="hidden md:flex items-center gap-6 lg:gap-8">
           <ul class="flex items-center gap-6 lg:gap-8 list-none">
             <li>
-              <NuxtLink to="/uber-uns" class="text-primary-blue text-sm font-medium hover:opacity-70 transition-opacity">
+              <a href="/#uber-uns" class="text-primary-blue text-sm font-medium hover:opacity-70 transition-opacity">
                 Über uns
-              </NuxtLink>
+              </a>
             </li>
             <li>
-              <NuxtLink to="/karte" class="text-primary-blue text-sm font-medium hover:opacity-70 transition-opacity">
-                Karte
-              </NuxtLink>
+              <a href="/#matcha" class="text-primary-blue text-sm font-medium hover:opacity-70 transition-opacity">
+                Matcha
+              </a>
             </li>
             <li>
-              <NuxtLink to="/galerie" class="text-primary-blue text-sm font-medium hover:opacity-70 transition-opacity">
-                Galerie
-              </NuxtLink>
+              <a href="/#getraenke" class="text-primary-blue text-sm font-medium hover:opacity-70 transition-opacity">
+                Getränke
+              </a>
             </li>
             <li>
-              <NuxtLink to="/aktuelles" class="text-primary-blue text-sm font-medium hover:opacity-70 transition-opacity">
+              <a href="/#aktuelles" class="text-primary-blue text-sm font-medium hover:opacity-70 transition-opacity">
                 Aktuelles
-              </NuxtLink>
+              </a>
             </li>
           </ul>
 
-          <NuxtLink to="/kontakt" class="btn-outline">
-            Kontakt
-          </NuxtLink>
+          <a href="/#besuch" class="btn-outline">
+            Besuch uns
+          </a>
         </div>
 
         <!-- Hamburger (nur Mobile) -->
@@ -52,5 +52,11 @@
     <main>
       <slot />
     </main>
+
+    <TheFooter />
   </div>
 </template>
+
+<script setup>
+import TheFooter from "~/components/TheFooter.vue";
+</script>
