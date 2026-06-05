@@ -9,17 +9,16 @@
         </svg>
 
         <nav class="footer-nav">
-          <NuxtLink to="/uber-uns">Über uns</NuxtLink>
-          <NuxtLink to="/karte">Karte</NuxtLink>
-          <NuxtLink to="/galerie">Galerie</NuxtLink>
-          <NuxtLink to="/aktuelles">Aktuelles</NuxtLink>
-          <NuxtLink to="/kontakt">Kontakt</NuxtLink>
+          <NuxtLink to="/#uber-uns">Über uns</NuxtLink>
+          <NuxtLink to="/#karte">Karte</NuxtLink>
+          <NuxtLink to="/#aktuelles">Aktuelles</NuxtLink>
+          <NuxtLink to="/#besuch">Kontakt</NuxtLink>
         </nav>
       </div>
 
       <div class="footer-bottom">
         <p class="footer-copy">© {{ new Date().getFullYear() }} Moku Café · Mondgasse 7, 01067 Dresden</p>
-        <p class="footer-copy">Zeremonieller Matcha aus Uji und Nishio.</p>
+        <p class="footer-copy">Specialty Coffee und kreative Getränke aus Dresden.</p>
       </div>
     </div>
   </footer>

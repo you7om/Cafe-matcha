@@ -1,12 +1,12 @@
 <template>
   <section class="menu">
-    <h2 class="menu-title">Die <em>Karte</em></h2>
+    <h2 class="menu-title">Unsere <em>Karte</em></h2>
 
     <div class="menu-grid">
       <div class="menu-col">
-        <span class="col-label">Matcha</span>
+        <span class="col-label">Kaffee</span>
         <ul class="item-list">
-          <li v-for="item in matcha" :key="item.name" class="menu-item">
+          <li v-for="item in kaffee" :key="item.name" class="menu-item">
             <div class="item-header">
               <span class="item-name">{{ item.name }}</span>
               <span class="item-price">{{ item.price }}</span>
@@ -17,9 +17,9 @@
       </div>
 
       <div class="menu-col">
-        <span class="col-label">Kaffee</span>
+        <span class="col-label">Spezialitäten</span>
         <ul class="item-list">
-          <li v-for="item in kaffee" :key="item.name" class="menu-item">
+          <li v-for="item in spezialitaeten" :key="item.name" class="menu-item">
             <div class="item-header">
               <span class="item-name">{{ item.name }}</span>
               <span class="item-price">{{ item.price }}</span>
@@ -38,19 +38,15 @@
           <span class="extra-price">{{ extra.price }}</span>
         </li>
       </ul>
-      <p class="extras-note">Artikel mit „iced" ohne Aufpreis erhältlich.</p>
     </div>
   </section>
 </template>
 
 <script setup>
-const matcha = [
-  { name: 'Classic Matcha Latte', price: '4,80 €', desc: 'Zeremonieller Matcha, Hafermilch.' },
-  { name: 'Yuzu Matcha Tonic', price: '6,80 €', desc: 'Matcha, Yuzu-Saft, Tonic Water. Nur kalt.' },
-  { name: 'Strawberry Matcha Latte', price: '6,50 €', desc: 'Matcha, Erdbeerpüree, Milch. Nur kalt.' },
-  { name: 'Coconut Cloud Matcha', price: '6,90 €', desc: 'Matcha, Kokosmilch, cremiger Schaum. Nur kalt.' },
-  { name: 'Hojicha Sesam Latte', price: '6,20 €', desc: 'Gerösteter Hojicha, schwarzer Sesam, Hafermilch.' },
-  { name: 'Sakura Matcha Latte', price: '6,50 €', desc: 'Matcha, Kirschblütensirup, Reismilch. Nur im Frühling.' },
+const spezialitaeten = [
+  { name: 'Orange Bumble Coffee', price: '6,80 €', desc: 'Cold Brew, Orangensaft, Eiswürfel. Nur kalt.' },
+  { name: 'Coconut Cold Brew', price: '6,50 €', desc: 'Cold Brew, Kokosmilch, Vanilleextrakt. Nur kalt.' },
+  { name: 'Iced Caramel Macchiato', price: '6,20 €', desc: 'Espresso, Hafermilch, Karamellsirup. Nur kalt.' },
 ]
 
 const kaffee = [
@@ -59,11 +55,9 @@ const kaffee = [
   { name: 'Latte', price: '4,20 €' },
   { name: 'Cappuccino', price: '3,90 €' },
   { name: 'Flat White', price: '4,50 €' },
-  { name: 'Dirty Matcha', price: '5,50 €', desc: 'Espresso über Matcha. Kräftig, intensiv, nur kalt.' },
 ]
 
 const extras = [
-  { name: '+ Iced', price: '0,30 €' },
   { name: '+ To go', price: '0,20 €' },
   { name: '+ Hafermilch', price: '0,20 €' },
   { name: '+ Kokosmilch', price: '0,50 €' },
@@ -74,7 +68,7 @@ const extras = [
 @reference "../assets/css/main.css";
 
 .menu {
-  @apply bg-white w-3/4 2xl:w-3/5 mx-auto py-16 md:py-24;
+  @apply bg-white w-full px-6 md:px-0 md:w-3/4 2xl:w-3/5 md:mx-auto py-16 md:py-24;
 }
 
 .menu-title {

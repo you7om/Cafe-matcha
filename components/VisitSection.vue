@@ -15,7 +15,7 @@
         </ul>
       </div>
 
-      <div class="visit-block">
+      <div class="visit-block md:pl-12">
         <span class="block-label">Adresse & Kontakt</span>
         <ul class="info-list">
           <li class="info-row">
@@ -62,7 +62,7 @@ const hours = [
 @reference "../assets/css/main.css";
 
 .visit {
-  @apply bg-white w-3/4 2xl:w-3/5 mx-auto py-16 md:py-24;
+  @apply bg-white w-full px-6 md:px-0 md:w-3/4 2xl:w-3/5 md:mx-auto py-16 md:py-24;
 }
 
 .visit-title {

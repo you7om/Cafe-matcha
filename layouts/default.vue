@@ -1,7 +1,7 @@
 <template>
   <div class="min-h-screen bg-white">
     <header class="bg-white py-4 relative z-50">
-      <nav class="flex items-center justify-between w-3/4 2xl:w-3/5 mx-auto">
+      <nav class="flex items-center justify-between w-full px-4 md:px-0 md:w-3/4 2xl:w-3/5 md:mx-auto">
         <!-- Logo -->
         <a href="/">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 56" class="h-10 w-auto" aria-label="Moku">
@@ -35,7 +35,7 @@
 
       <!-- Mobile Menu -->
       <div v-if="menuOpen" class="md:hidden bg-white border-t border-gray-100 mt-4">
-        <ul class="list-none flex flex-col w-3/4 mx-auto py-6 gap-0">
+        <ul class="list-none flex flex-col px-6 py-6 gap-0">
           <li v-for="link in navLinks" :key="link.href">
             <a :href="link.href" class="mobile-nav-link" @click="menuOpen = false">
               {{ link.label }}

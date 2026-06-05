@@ -7,10 +7,10 @@
     <div class="announcements-grid">
       <div class="card">
         <span class="card-tag">Neu</span>
-        <h3 class="card-title">Matcha-Tasting samstags</h3>
+        <h3 class="card-title">Coffee-Tasting samstags</h3>
         <p class="card-body">
-          Jeden Samstag bieten wir ein kleines Matcha-Tasting an. Drei Varianten
-          zum Vergleichen, mit kurzer Erklärung zu Herkunft und Zubereitung.
+          Jeden Samstag bieten wir ein kleines Coffee-Tasting an. Drei Sorten
+          zum Vergleichen, mit kurzer Erklärung zu Herkunft und Röstung.
           Keine Anmeldung nötig, solange Plätze frei sind.
         </p>
       </div>
@@ -42,7 +42,7 @@
 @reference "../assets/css/main.css";
 
 .announcements {
-  @apply bg-white w-3/4 2xl:w-3/5 mx-auto py-16 md:py-24;
+  @apply bg-white w-full px-6 md:px-0 md:w-3/4 2xl:w-3/5 md:mx-auto py-16 md:py-24;
 }
 
 .announcements-title {

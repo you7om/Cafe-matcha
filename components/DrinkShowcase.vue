@@ -1,7 +1,7 @@
 <template>
   <section class="showcase">
     <div class="showcase-header">
-      <h2 class="showcase-title">Unsere <em>Getränke</em></h2>
+      <h2 class="showcase-title">Sommer <em>Getränke</em></h2>
     </div>
 
     <div
@@ -33,8 +33,8 @@
     </div>
 
     <div class="showcase-cta">
-      <a href="/getraenke" class="btn-primary">Alle Getränke ansehen</a>
-      <a href="/karte" class="btn-outline">Karte</a>
+      <a href="/#getraenke" class="btn-primary">Alle Getränke ansehen</a>
+      <a href="/#karte" class="btn-outline">Karte</a>
     </div>
   </section>
 </template>
@@ -42,36 +42,36 @@
 <script setup>
 const drinks = [
   {
-    name: 'Yuzu Matcha Tonic',
+    name: 'Orange Bumble Coffee',
     price: '6,80 €',
-    ingredient: 'Yuzu',
-    image: '/yuzu-matcha.png',
+    ingredient: 'Orange',
+    image: '/bumble-coffee.png',
     layers: [
-      { title: 'Obere Schicht', text: 'Zeremonieller Matcha, kalt aufgeschlagen. Kräftig grün, leicht herb obenauf.' },
-      { title: 'Mittlere Schicht', text: 'Yuzu-Saft. Intensiv aromatisch, zwischen Zitrone und Grapefruit.' },
-      { title: 'Untere Schicht', text: 'Tonic Water. Spritzig, leicht bitter, die Grundlage.' },
+      { title: 'Obere Schicht', text: 'Cold Brew, kräftig und glatt. Dunkel, konzentriert.' },
+      { title: 'Mittlere Schicht', text: 'Frischer Orangensaft. Fruchtig-säuerlich, ein heller Kontrast zum Kaffee.' },
+      { title: 'Untere Schicht', text: 'Eiswürfel. Klirrend kalt, die erfrischende Basis.' },
     ],
   },
   {
-    name: 'Coconut Cloud Matcha',
-    price: '6,90 €',
-    ingredient: 'Kokos',
-    image: '/cloud-matcha.png',
-    layers: [
-      { title: 'Obere Schicht', text: 'Dicker weißer Schaum, spiralförmig aufgetragen, mit Matcha-Pulver bestreut. Luftig, cremig, der erste Eindruck.' },
-      { title: 'Mittlere Schicht', text: 'Zeremonieller Matcha, dunkelgrün, noch in Bewegung. Kräftig, intensiv, grasig.' },
-      { title: 'Untere Schicht', text: 'Kokosmilch, cremig und mild. Der sanfte Gegenpol zum Matcha.' },
-    ],
-  },
-  {
-    name: 'Strawberry Matcha Latte',
+    name: 'Coconut Cold Brew',
     price: '6,50 €',
-    ingredient: 'Erdbeere',
-    image: '/strawberry-matcha.png',
+    ingredient: 'Kokos',
+    image: '/tonic-cafe.png',
     layers: [
-      { title: 'Obere Schicht', text: 'Drei frische Erdbeeren auf einem Spieß. Saftig, rot, der Blickfang.' },
-      { title: 'Mittlere Schicht', text: 'Zeremonieller Matcha mit Milch. Kräftig grün, cremig, intensiv.' },
-      { title: 'Untere Schicht', text: 'Erdbeerpüree. Süßlich, fruchtig, leuchtendes Rot.' },
+      { title: 'Obere Schicht', text: 'Cold Brew, kräftig und dunkel. Intensiv, glatt.' },
+      { title: 'Mittlere Schicht', text: 'Kokosmilch, cremig und mild. Der sanfte Gegenpol zum Kaffee.' },
+      { title: 'Untere Schicht', text: 'Vanilleextrakt mit Kokosmilch. Süßlich, aromatisch, die weiche Basis.' },
+    ],
+  },
+  {
+    name: 'Iced Caramel Macchiato',
+    price: '6,20 €',
+    ingredient: 'Karamell',
+    image: '/iced-macchiato.png',
+    layers: [
+      { title: 'Obere Schicht', text: 'Karamellsirup, goldbraun aufgeträufelt. Süß, aromatisch.' },
+      { title: 'Mittlere Schicht', text: 'Espresso, frisch gezogen und kräftig. Dunkel, intensiv, langsam absinkend.' },
+      { title: 'Untere Schicht', text: 'Hafermilch mit Vanille. Cremig, sanft gesüßt, die helle Basis.' },
     ],
   },
 ]
@@ -81,7 +81,7 @@ const drinks = [
 @reference "../assets/css/main.css";
 
 .showcase {
-  @apply bg-white w-3/4 2xl:w-3/5 mx-auto py-16 md:py-24;
+  @apply bg-white w-full px-6 md:px-0 md:w-3/4 2xl:w-3/5 md:mx-auto py-16 md:py-24;
 }
 
 .showcase-header {

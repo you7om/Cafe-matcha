@@ -3,7 +3,7 @@
     <div class="content">
       <div class="content-inner">
         <p class="eyebrow">
-          Matcha · Coffee · Vegan — Mondgasse 7, Dresden
+          Coffee · Spezialitäten · Vegan — Mondgasse 7, Dresden
         </p>
 
         <h1 class="headline">
@@ -12,9 +12,9 @@
 
         <p class="description">
           Wir sind ein kleines Café in Dresden mit einer großen Leidenschaft für
-          Matcha. Zeremonielle Qualität aus Japan, ungewöhnliche Kombinationen
-          mit Yuzu, Sesam oder Kokos und jede Saison etwas Neues. Handgefertigt,
-          immer anders.
+          guten Kaffee. Specialty Coffee aus fairem Anbau, kreative Getränke mit
+          frischen Früchten oder Kokosmilch und jede Saison etwas Neues.
+          Handgefertigt, immer auf Bestellung.
         </p>
 
         <div class="hours-row">
@@ -25,8 +25,8 @@
         </div>
 
         <div class="buttons">
-          <NuxtLink to="/karte" class="btn-primary">Karte ansehen</NuxtLink>
-          <NuxtLink to="/kontakt" class="btn-outline">Kontakt</NuxtLink>
+          <a href="/#karte" class="btn-primary">Karte ansehen</a>
+          <a href="/#besuch" class="btn-outline">Kontakt</a>
         </div>
       </div>
     </div>
@@ -41,11 +41,11 @@
 @reference "../assets/css/main.css";
 
 .header {
-  @apply bg-white flex flex-row justify-between gap-12 items-stretch w-3/4 2xl:w-3/5 mx-auto pt-10;
+  @apply bg-white flex flex-col md:flex-row justify-between md:gap-12 items-stretch w-full md:w-3/4 2xl:w-3/5 mx-auto md:pt-10;
 }
 
 .content {
-  @apply flex flex-col px-8 py-12 md:px-0 md:py-20;
+  @apply flex flex-col px-6 py-8 md:px-0 md:py-20;
 }
 
 .content-inner {
@@ -82,7 +82,7 @@
 }
 
 .image-col {
-  @apply hidden md:flex shrink-0 w-80 lg:w-96 xl:w-110;
+  @apply flex order-first md:order-last shrink-0 w-full h-64 sm:h-80 md:w-80 md:h-auto lg:w-96 xl:w-110;
 }
 
 .hero-image {
