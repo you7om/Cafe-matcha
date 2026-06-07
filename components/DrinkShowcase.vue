@@ -81,7 +81,7 @@ const drinks = [
 @reference "../assets/css/main.css";
 
 .showcase {
-  @apply bg-white w-full px-6 md:px-0 md:w-3/4 2xl:w-3/5 md:mx-auto py-16 md:py-24;
+  @apply bg-white w-full px-6 md:px-0 md:w-3/4 2xl:w-3/5 md:mx-auto py-8 md:py-12;
 }
 
 .showcase-header {
@@ -102,7 +102,7 @@ const drinks = [
 }
 
 .drink-row {
-  @apply flex flex-col md:flex-row items-stretch gap-12 md:gap-20 mb-20 md:mb-28;
+  @apply flex flex-col md:flex-row items-stretch gap-12 md:gap-20 mb-20 md:mb-15;
 }
 
 .drink-row--reversed {
@@ -114,11 +114,11 @@ const drinks = [
 }
 
 .drink-image-frame {
-  @apply overflow-hidden;
+  @apply overflow-hidden md:max-w-[85%] md:mx-auto;
 }
 
 .drink-image {
-  @apply w-full block;
+  @apply w-full h-auto block;
 }
 
 .drink-content {
@@ -143,7 +143,7 @@ const drinks = [
 }
 
 .layer-text {
-  @apply text-gray-600 leading-relaxed;
+  @apply text-gray-600 text-lg leading-relaxed;
 }
 
 .drink-footer {

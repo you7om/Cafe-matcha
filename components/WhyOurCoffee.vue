@@ -41,11 +41,12 @@ const reasons = [
 @reference "../assets/css/main.css";
 
 .why {
-  @apply bg-white w-full px-6 md:px-0 md:w-3/4 2xl:w-3/5 md:mx-auto py-16 md:py-24;
+  @apply bg-white w-full px-6 md:px-0 md:w-3/4 2xl:w-3/5 md:mx-auto py-8 md:py-12;
 }
 
 .why-title {
-  @apply text-primary-blue text-4xl md:text-5xl font-light leading-tight mb-12 md:mb-16;
+  @apply text-primary-blue text-4xl md:text-5xl font-light leading-tight 
+  mb-12 md:mb-16;
   font-family: 'Playfair Display', serif;
 }
 
@@ -54,13 +55,15 @@ const reasons = [
 }
 
 .why-inner {
-  @apply flex flex-row items-center md:gap-20;
+  @apply flex flex-row items-center justify-between md:gap-20;
 }
 
-.why-inner::after {
-  content: '';
-  display: table;
-  clear: both;
+@media (max-width: 767px) {
+  .why-inner::after {
+    content: '';
+    display: table;
+    clear: both;
+  }
 }
 
 .why-image-col {
@@ -116,10 +119,10 @@ const reasons = [
 }
 
 .why-text-full {
-  @apply hidden md:inline text-gray-700 text-lg leading-snug;
+  @apply hidden md:inline text-gray-700 text-lg leading-relaxed;
 }
 
 .why-text-short {
-  @apply inline md:hidden text-gray-700 text-base leading-snug;
+  @apply inline md:hidden text-gray-700 text-lg leading-relaxed;
 }
 </style>

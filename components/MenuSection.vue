@@ -68,7 +68,7 @@ const extras = [
 @reference "../assets/css/main.css";
 
 .menu {
-  @apply bg-white w-full px-6 md:px-0 md:w-3/4 2xl:w-3/5 md:mx-auto py-16 md:py-24;
+  @apply bg-white w-full px-6 md:px-0 md:w-3/4 2xl:w-3/5 md:mx-auto py-8 md:py-12;
 }
 
 .menu-title {
@@ -89,7 +89,7 @@ const extras = [
 }
 
 .col-label {
-  @apply text-primary-blue text-xs tracking-widest uppercase block mb-5;
+  @apply text-primary-blue text-xs font-semibold tracking-widest uppercase block mb-5;
 }
 
 .item-list {
@@ -113,7 +113,7 @@ const extras = [
 }
 
 .item-desc {
-  @apply text-gray-500 text-sm mt-1 leading-snug;
+  @apply text-gray-600 text-base mt-1 leading-relaxed;
 }
 
 .extras {

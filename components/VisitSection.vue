@@ -62,7 +62,7 @@ const hours = [
 @reference "../assets/css/main.css";
 
 .visit {
-  @apply bg-white w-full px-6 md:px-0 md:w-3/4 2xl:w-3/5 md:mx-auto py-16 md:py-24;
+  @apply bg-white w-full px-6 md:px-0 md:w-3/4 2xl:w-3/5 md:mx-auto py-8 md:py-12;
 }
 
 .visit-title {
@@ -83,7 +83,7 @@ const hours = [
 }
 
 .block-label {
-  @apply text-primary-blue text-xs tracking-widest uppercase block mb-5;
+  @apply text-primary-blue text-xs font-semibold tracking-widest uppercase block mb-5;
 }
 
 .hours-list {
@@ -103,7 +103,7 @@ const hours = [
 }
 
 .hours-closed {
-  @apply text-gray-400;
+  @apply text-gray-600;
 }
 
 .info-list {
@@ -123,6 +123,6 @@ const hours = [
 }
 
 .info-sub {
-  @apply text-gray-400 text-sm;
+  @apply text-gray-600 text-sm;
 }
 </style>

@@ -26,7 +26,7 @@
 
         <div class="buttons">
           <a href="/#karte" class="btn-primary">Karte ansehen</a>
-          <a href="/#besuch" class="btn-outline">Kontakt</a>
+          <a href="/#besuch" class="btn-outline">Öffnungszeiten</a>
         </div>
       </div>
     </div>
@@ -41,19 +41,62 @@
 @reference "../assets/css/main.css";
 
 .header {
-  @apply bg-white flex flex-col md:flex-row justify-between md:gap-12 items-stretch w-full md:w-3/4 2xl:w-3/5 mx-auto md:pt-10;
+  @apply bg-white flex flex-col md:flex-row justify-between md:gap-12
+  items-stretch w-full md:w-3/4 2xl:w-3/5 mx-auto py-12;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Mobil: Gradient von transparent oben → weiß unten */
+.header::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(255, 255, 255, 1) 0%,
+    rgba(255, 255, 255, 0.97) 28%,
+    rgba(255, 255, 255, 0.35) 58%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  z-index: 1;
+}
+
+@media (max-width: 767px) {
+  .header {
+    min-height: 88vh;
+    justify-content: flex-end;
+  }
+}
+
+@media (min-width: 768px) {
+  .header {
+    overflow: visible;
+  }
+  .header::before {
+    display: none;
+  }
 }
 
 .content {
-  @apply flex flex-col px-6 py-8 md:px-0 md:py-20;
+  @apply flex flex-col px-6  md:px-0 ;
+  position: relative;
+  z-index: 2;
+}
+
+@media (min-width: 768px) {
+  .content {
+    position: static;
+    z-index: auto;
+  }
 }
 
 .content-inner {
-  @apply flex flex-col justify-around w-full max-w-lg h-full;
+  @apply flex flex-col justify-between w-full max-w-lg h-full;
 }
 
 .eyebrow {
-  @apply text-primary-blue text-xs tracking-widest uppercase mb-4 md:mb-6;
+  @apply text-primary-blue text-xs font-semibold tracking-widest uppercase mb-4 md:mb-6;
 }
 
 .headline {
@@ -66,15 +109,15 @@
 }
 
 .description {
-  @apply text-gray-700 text-lg leading-relaxed mb-6 md:mb-8;
+  @apply hidden md:block text-gray-700 text-lg leading-relaxed mb-6 md:mb-8;
 }
 
 .hours-row {
-  @apply flex flex-wrap items-center gap-3 text-base text-gray-500 mb-8;
+  @apply flex flex-wrap items-center gap-3 text-base text-gray-700 mb-8;
 }
 
 .hours-label {
-  @apply text-gray-800 font-medium;
+  @apply text-gray-800 font-semibold;
 }
 
 .buttons {
@@ -82,10 +125,42 @@
 }
 
 .image-col {
-  @apply flex order-first md:order-last shrink-0 w-full h-64 sm:h-80 md:w-80 md:h-auto lg:w-96 xl:w-110;
+  /* Mobil: Hintergrundbild */
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+}
+
+@media (min-width: 768px) {
+  .image-col {
+    position: static;
+    display: flex;
+    flex-shrink: 0;
+    order: 1;
+    width: 20rem;
+    height: auto;
+    aspect-ratio: 4 / 5;
+  }
+}
+
+@media (min-width: 1024px) {
+  .image-col { width: 24rem; }
+}
+
+@media (min-width: 1280px) {
+  .image-col { width: 27.5rem; }
 }
 
 .hero-image {
   @apply w-full h-full object-cover;
+  object-position: center 25%;
+}
+
+@media (min-width: 768px) {
+  .hero-image {
+    object-position: center center;
+  }
 }
 </style>

@@ -34,7 +34,7 @@
 
 .about {
   @apply bg-white flex flex-col md:flex-row justify-between gap-12
-  items-stretch w-full md:w-3/4 2xl:w-3/5 md:mx-auto py-16 md:py-24;
+  items-stretch w-full md:w-3/4 2xl:w-3/5 md:mx-auto py-8 md:py-12;
 }
 
 .image-col {

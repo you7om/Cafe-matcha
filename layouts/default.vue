@@ -1,25 +1,25 @@
 <template>
   <div class="min-h-screen bg-white">
-    <header class="bg-white py-4 relative z-50">
+    <header class="bg-white py-5 border-b border-gray-100 relative z-50">
       <nav class="flex items-center justify-between w-full px-4 md:px-0 md:w-3/4 2xl:w-3/5 md:mx-auto">
         <!-- Logo -->
         <a href="/">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 56" class="h-10 w-auto" aria-label="Moku">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 56" class="h-11 w-auto" aria-label="Moku">
             <circle cx="28" cy="28" r="21" fill="#14357A" />
             <path d="M14,28 C18,21 23,35 28,28 C33,21 38,35 42,28" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round"/>
-            <text x="64" y="28" dominant-baseline="middle" font-family="'Playfair Display', Georgia, serif" font-size="24" font-style="italic" fill="#14357A">Moku</text>
+            <text x="64" y="28" dominant-baseline="middle" font-family="'Playfair Display', Georgia, serif" font-size="24" font-style="italic" letter-spacing="0.4" fill="#14357A">Moku</text>
           </svg>
         </a>
 
         <!-- Desktop Nav -->
-        <div class="hidden md:flex items-center gap-6 lg:gap-8">
-          <ul class="flex items-center gap-6 lg:gap-8 list-none">
+        <div class="hidden md:flex items-center gap-10 lg:gap-12">
+          <ul class="flex items-center gap-5 lg:gap-6 list-none">
             <li><a href="/#uber-uns" class="nav-link">Über uns</a></li>
             <li><a href="/#getraenke" class="nav-link">Getränke</a></li>
             <li><a href="/#karte" class="nav-link">Karte</a></li>
             <li><a href="/#aktuelles" class="nav-link">Aktuelles</a></li>
           </ul>
-          <a href="/#besuch" class="btn-outline">Besuch uns</a>
+          <a href="/#besuch" class="btn-outline tracking-wide">Kontakt</a>
         </div>
 
         <!-- Hamburger -->
@@ -42,7 +42,7 @@
             </a>
           </li>
           <li class="pt-6">
-            <a href="/#besuch" class="btn-primary" @click="menuOpen = false">Besuch uns</a>
+            <a href="/#besuch" class="btn-primary tracking-wide" @click="menuOpen = false">Besuch uns</a>
           </li>
         </ul>
       </div>
@@ -74,11 +74,11 @@ const navLinks = [
 @reference "../assets/css/main.css";
 
 .nav-link {
-  @apply text-primary-blue text-sm font-medium hover:opacity-70 transition-opacity;
+  @apply text-primary-blue/80 text-sm font-medium tracking-wide hover:text-primary-blue transition-colors;
 }
 
 .mobile-nav-link {
-  @apply block text-primary-blue text-lg font-light py-4 border-b border-gray-100 hover:opacity-70 transition-opacity;
+  @apply block text-primary-blue text-lg font-light py-5 border-b border-gray-100 hover:opacity-70 transition-opacity;
   font-family: 'Playfair Display', serif;
 }
 </style>
