@@ -29,11 +29,11 @@
 
 <script setup>
 const reasons = [
-  { text: 'Frisch gemahlen, auf Bestellung – kein Kaffee von der Warmhalteplatte.', short: 'Frisch gemahlen, auf Bestellung.' },
-  { text: 'Kreative Kombinationen – von klassisch bis ungewöhnlich, jede Saison neu.', short: 'Kreativ – jede Saison neu.' },
-  { text: 'Specialty Coffee aus fairem Anbau – direkte Beziehungen, klare Herkunft.', short: 'Specialty Coffee, fairer Anbau.' },
-  { text: 'Pflanzliche Milchalternativen – Hafer, Kokos oder Soja auf Wunsch.', short: 'Hafer, Kokos oder Soja.' },
-  { text: 'Ein Ort zum Durchatmen – kein Stress, nur guter Kaffee.', short: 'Ein Ort zum Durchatmen.' },
+  { text: 'Unser Kaffee wird aus sorgfältig ausgewählten Bohnen hergestellt und überzeugt durch seinen aromatischen Geschmack.', short: 'Unser Kaffee schmeckt besonders aromatisch und ausgewogen.' },
+  { text: 'Die Bohnen werden schonend geröstet, damit sich ihr volles Aroma entfalten kann.', short: 'Die Bohnen werden schonend geröstet.' },
+  { text: 'Unser Kaffee bietet die perfekte Balance zwischen Geschmack, Stärke und Bekömmlichkeit.', short: 'Unser Kaffee hat eine hohe Qualität.' },
+  { text: 'Durch die hohe Qualität der Zutaten genießen Sie bei jeder Tasse ein besonderes Kaffeeerlebnis.', short: 'Jede Tasse sorgt für echten Genuss.' },
+  { text: 'Unser Kaffee eignet sich sowohl für einen energiereichen Start in den Tag als auch für entspannte Momente zwischendurch.', short: 'Er passt perfekt zu jeder Tageszeit.' },
 ]
 </script>
 
@@ -41,7 +41,7 @@ const reasons = [
 @reference "../assets/css/main.css";
 
 .why {
-  @apply bg-white w-full px-6 md:px-0 md:w-3/4 2xl:w-3/5 md:mx-auto py-8 md:py-12;
+  @apply bg-white w-full px-6 md:px-0 md:w-3/4 2xl:w-3/5 md:mx-auto py-8 md:py-14;
 }
 
 .why-title {
@@ -119,10 +119,10 @@ const reasons = [
 }
 
 .why-text-full {
-  @apply hidden md:inline text-gray-700 text-lg leading-relaxed;
+  @apply hidden md:inline text-gray-800 text-lg leading-relaxed;
 }
 
 .why-text-short {
-  @apply inline md:hidden text-gray-700 text-lg leading-relaxed;
+  @apply inline md:hidden text-gray-800 text-lg leading-relaxed;
 }
 </style>

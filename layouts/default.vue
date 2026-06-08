@@ -1,6 +1,6 @@
 <template>
   <div class="min-h-screen bg-white">
-    <header class="bg-white py-5 border-b border-gray-100 relative z-50">
+    <header class="bg-white py-5 border-b border-gray-100 relative z-50 shadow-sm">
       <nav class="flex items-center justify-between w-full px-4 md:px-0 md:w-3/4 2xl:w-3/5 md:mx-auto">
         <!-- Logo -->
         <a href="/">

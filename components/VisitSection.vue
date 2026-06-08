@@ -62,7 +62,7 @@ const hours = [
 @reference "../assets/css/main.css";
 
 .visit {
-  @apply bg-white w-full px-6 md:px-0 md:w-3/4 2xl:w-3/5 md:mx-auto py-8 md:py-12;
+  @apply bg-white w-full px-6 md:px-0 md:w-3/4 2xl:w-3/5 md:mx-auto py-8 md:py-14;
 }
 
 .visit-title {
@@ -91,7 +91,7 @@ const hours = [
 }
 
 .hours-row {
-  @apply flex justify-between border-t border-gray-100 py-3 text-gray-700;
+  @apply flex justify-between border-t border-gray-100 py-3 text-gray-800;
 }
 
 .hours-day {
@@ -111,7 +111,7 @@ const hours = [
 }
 
 .info-row {
-  @apply flex items-start gap-4 border-t border-gray-100 py-4 text-gray-700;
+  @apply flex items-start gap-4 border-t border-gray-100 py-4 text-gray-800;
 }
 
 .info-icon {

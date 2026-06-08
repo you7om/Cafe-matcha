@@ -35,7 +35,7 @@
 }
 
 .footer-inner {
-  @apply w-3/4 2xl:w-3/5 mx-auto py-12 md:py-16 flex flex-col gap-12;
+  @apply w-3/4 2xl:w-3/5 mx-auto py-12 md:py-18 flex flex-col gap-12;
 }
 
 .footer-top {

@@ -4,31 +4,15 @@
       <h2 class="showcase-title">Sommer <em>Getränke</em></h2>
     </div>
 
-    <div
-      v-for="(drink, i) in drinks"
-      :key="drink.name"
-      class="drink-row"
-      :class="{ 'drink-row--reversed': i % 2 !== 0 }"
-    >
-      <div class="drink-image-col">
+    <div class="drink-grid">
+      <div v-for="drink in drinks" :key="drink.name" class="drink-card">
         <div class="drink-image-frame">
           <img :src="drink.image" :alt="drink.name" class="drink-image" />
         </div>
-      </div>
 
-      <div class="drink-content">
         <h3 class="drink-name">{{ drink.name }}</h3>
-
-        <div class="drink-layers">
-          <div v-for="layer in drink.layers" :key="layer.title" class="drink-layer">
-            <span class="layer-title">{{ layer.title }}</span>
-            <p class="layer-text">{{ layer.text }}</p>
-          </div>
-        </div>
-
-        <div class="drink-footer">
-          <span class="drink-price">{{ drink.price }}</span>
-        </div>
+        <p class="drink-desc">{{ drink.desc }}</p>
+        <span class="drink-price">{{ drink.price }}</span>
       </div>
     </div>
 
@@ -44,35 +28,20 @@ const drinks = [
   {
     name: 'Orange Bumble Coffee',
     price: '6,80 €',
-    ingredient: 'Orange',
     image: '/bumble-coffee.png',
-    layers: [
-      { title: 'Obere Schicht', text: 'Cold Brew, kräftig und glatt. Dunkel, konzentriert.' },
-      { title: 'Mittlere Schicht', text: 'Frischer Orangensaft. Fruchtig-säuerlich, ein heller Kontrast zum Kaffee.' },
-      { title: 'Untere Schicht', text: 'Eiswürfel. Klirrend kalt, die erfrischende Basis.' },
-    ],
+    desc: 'Cold Brew trifft auf frischen Orangensaft – fruchtig, kühl und erfrischend anders.',
   },
   {
     name: 'Coconut Cold Brew',
     price: '6,50 €',
-    ingredient: 'Kokos',
     image: '/tonic-cafe.png',
-    layers: [
-      { title: 'Obere Schicht', text: 'Cold Brew, kräftig und dunkel. Intensiv, glatt.' },
-      { title: 'Mittlere Schicht', text: 'Kokosmilch, cremig und mild. Der sanfte Gegenpol zum Kaffee.' },
-      { title: 'Untere Schicht', text: 'Vanilleextrakt mit Kokosmilch. Süßlich, aromatisch, die weiche Basis.' },
-    ],
+    desc: 'Kräftiger Cold Brew mit cremiger Kokosmilch und einem Hauch Vanille.',
   },
   {
     name: 'Iced Caramel Macchiato',
     price: '6,20 €',
-    ingredient: 'Karamell',
     image: '/iced-macchiato.png',
-    layers: [
-      { title: 'Obere Schicht', text: 'Karamellsirup, goldbraun aufgeträufelt. Süß, aromatisch.' },
-      { title: 'Mittlere Schicht', text: 'Espresso, frisch gezogen und kräftig. Dunkel, intensiv, langsam absinkend.' },
-      { title: 'Untere Schicht', text: 'Hafermilch mit Vanille. Cremig, sanft gesüßt, die helle Basis.' },
-    ],
+    desc: 'Espresso, Hafermilch und Karamell – süß, kräftig und perfekt gekühlt.',
   },
 ]
 </script>
@@ -81,7 +50,7 @@ const drinks = [
 @reference "../assets/css/main.css";
 
 .showcase {
-  @apply bg-white w-full px-6 md:px-0 md:w-3/4 2xl:w-3/5 md:mx-auto py-8 md:py-12;
+  @apply bg-white w-full px-6 md:px-0 md:w-3/4 2xl:w-3/5 md:mx-auto py-8 md:py-14;
 }
 
 .showcase-header {
@@ -89,7 +58,7 @@ const drinks = [
 }
 
 .showcase-title {
-  @apply text-primary-blue text-4xl md:text-5xl font-light leading-tight mb-3;
+  @apply text-primary-blue text-4xl md:text-5xl font-light leading-tight;
   font-family: 'Playfair Display', serif;
 }
 
@@ -101,61 +70,37 @@ const drinks = [
   @apply text-gray-500 text-lg;
 }
 
-.drink-row {
-  @apply flex flex-col md:flex-row items-stretch gap-12 md:gap-20 mb-20 md:mb-15;
+.drink-grid {
+  @apply grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-10 mb-4;
 }
 
-.drink-row--reversed {
-  @apply md:flex-row-reverse;
-}
-
-.drink-image-col {
-  @apply w-full md:flex-1;
+.drink-card {
+  @apply flex flex-col items-center text-center;
 }
 
 .drink-image-frame {
-  @apply overflow-hidden md:max-w-[85%] md:mx-auto;
+  @apply overflow-hidden w-full max-w-[85%] h-80 md:h-96 flex items-center justify-center mb-6;
 }
 
 .drink-image {
-  @apply w-full h-auto block;
-}
-
-.drink-content {
-  @apply flex flex-col justify-center w-full md:flex-1;
+  @apply max-w-full max-h-full w-auto h-auto object-contain block;
 }
 
 .drink-name {
-  @apply text-primary-blue text-3xl md:text-4xl font-light leading-tight mb-8;
+  @apply text-primary-blue text-2xl md:text-3xl font-light leading-tight mb-2;
   font-family: 'Playfair Display', serif;
-}
-
-.drink-layers {
-  @apply flex flex-col gap-5 mb-8;
-}
-
-.drink-layer {
-  @apply border-t border-gray-100 pt-4;
-}
-
-.layer-title {
-  @apply text-primary-blue text-sm font-semibold tracking-wide block mb-1;
-}
-
-.layer-text {
-  @apply text-gray-600 text-lg leading-relaxed;
-}
-
-.drink-footer {
-  @apply flex items-center gap-6;
 }
 
 .drink-price {
-  @apply text-primary-blue text-xl font-light tracking-wide;
+  @apply text-primary-blue text-lg font-light tracking-wide mb-3;
   font-family: 'Playfair Display', serif;
 }
 
+.drink-desc {
+  @apply text-gray-600 text-base leading-relaxed max-w-xs;
+}
+
 .showcase-cta {
-  @apply flex gap-4 justify-center;
+  @apply flex gap-4 justify-center mt-13;
 }
 </style>

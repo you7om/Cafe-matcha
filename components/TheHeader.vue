@@ -92,7 +92,7 @@
 }
 
 .content-inner {
-  @apply flex flex-col justify-between w-full max-w-lg h-full;
+  @apply flex flex-col justify-center gap-2 w-full max-w-lg h-full;
 }
 
 .eyebrow {
@@ -109,11 +109,11 @@
 }
 
 .description {
-  @apply hidden md:block text-gray-700 text-lg leading-relaxed mb-6 md:mb-8;
+  @apply hidden md:block text-gray-800 text-lg leading-relaxed mb-6 md:mb-8;
 }
 
 .hours-row {
-  @apply flex flex-wrap items-center gap-3 text-base text-gray-700 mb-8;
+  @apply flex flex-wrap items-center gap-3 text-base text-gray-800 mb-8;
 }
 
 .hours-label {

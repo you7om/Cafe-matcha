@@ -1,7 +1,7 @@
 <template>
   <section class="about">
     <div class="image-col">
-      <img src="/espresso-about.jpg" alt="Espresso" class="about-image" />
+      <img src="/blue-cup.png" alt="Coffee Beans" class="about-image" />
     </div>
 
     <div class="content">
@@ -9,18 +9,13 @@
         Kein Kompromiss bei der Qualität
       </h2>
 
-      <p class="body">
+      <p class="body mb-0!">
         Moku ist ein kleines Café mit großer Leidenschaft für guten Kaffee. Wir
-        beziehen unsere Bohnen direkt von kleinen Röstereien, arbeiten
-        ausschließlich mit Specialty-Coffee-Qualität und machen keine Kompromisse
-        bei der Zubereitung. Jede Tasse wird frisch auf Bestellung gemacht.
-        Das dauert etwas länger, macht aber den Unterschied.
-      </p>
-
-      <p class="body !mb-0">
-        Unsere Getränke kombinieren hochwertigen Kaffee mit ungewöhnlichen
-        Zutaten: Kokosmilch, frischen Früchten, aromatischen Sirupen. Jedes Getränk ist
-        anders, jede Saison bringt etwas Neues.
+        beziehen unsere Bohnen direkt von kleinen Röstereien und machen keine
+        Kompromisse bei der Zubereitung – jede Tasse wird frisch auf Bestellung
+        gemacht. Unsere Getränke kombinieren hochwertigen Kaffee mit
+        ungewöhnlichen Zutaten wie Kokosmilch, frischen Früchten und
+        aromatischen Sirupen.
       </p>
     </div>
   </section>
@@ -34,7 +29,7 @@
 
 .about {
   @apply bg-white flex flex-col md:flex-row justify-between gap-12
-  items-stretch w-full md:w-3/4 2xl:w-3/5 md:mx-auto py-8 md:py-12;
+  items-stretch w-full md:w-3/4 2xl:w-3/5 md:mx-auto py-8 md:py-14;
 }
 
 .image-col {
@@ -63,6 +58,6 @@
 }
 
 .body {
-  @apply text-gray-700 text-lg leading-relaxed mb-4 text-justify;
+  @apply text-gray-800 text-lg leading-relaxed mb-4 text-justify;
 }
 </style>
